@@ -1,0 +1,23 @@
+{
+  "name": "sahmat-online",
+  "version": "1.0.0",
+  "description": "Online chess with Stockfish game review (Cloudflare Workers + Durable Objects)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test --test-force-exit test/analysis.test.mjs test/server.test.mjs",
+    "sync": "cp node_modules/chess.js/dist/esm/chess.js public/lib/chess.js && cp node_modules/stockfish/bin/stockfish-19-lite-single.js public/engine/stockfish.js && cp node_modules/stockfish/bin/stockfish-19-lite-single.wasm public/engine/stockfish.wasm"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "stockfish": "^19.0.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  },
+  "type": "module",
+  "private": true
+}
