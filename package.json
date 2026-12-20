@@ -1,5 +1,5 @@
 {
-  "name": "sahmat-online",
+  "name": "chess",
   "version": "1.0.0",
   "description": "Online chess with Stockfish game review (Cloudflare Workers + Durable Objects)",
   "scripts": {
